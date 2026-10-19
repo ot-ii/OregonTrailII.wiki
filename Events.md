@@ -648,11 +648,10 @@
 
 ## Never Triggered
 
-The game handles these, but nothing posts them (the Crowd Control build can).
+The game handles these, but nothing posts them.
 
 - **Sick Livestock**: Continue as usual; Rest here awhile; Continue at a slower pace; Abandon sick animal; Administer a dose of vinegar; Administer grease or lard
 - **Indian Party Ahead**: Continue at a distance; Approach them; Wait to see what they do
-- **@ Died**: Continue
 - **Can’t Get Wagon Up The Hill**: Change method of going uphill; Lighten the load
 - **Not Enough Money to Pay Toll**: Offer trade in lieu of toll; Leave and don’t pay
 - **Sunday — All Stores Closed**: Wait until tomorrow; Oh - Never mind…
