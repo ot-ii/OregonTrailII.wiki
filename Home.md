@@ -8,4 +8,5 @@ The list of data registration:
 - [[Store items]]
 
 Other items
+- [[Newspapers]]
 - [[Easter eggs]]
