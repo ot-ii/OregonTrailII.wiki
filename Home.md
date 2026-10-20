@@ -5,6 +5,7 @@ This Wiki will contain all knowledge about the game, its decision making, and ot
 The list of data registration:
 - [[Ailments and cures]]
 - [[Events]]
+- [[Store items]]
 
 Other items
 - [[Easter eggs]]
