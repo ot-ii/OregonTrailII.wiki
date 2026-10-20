@@ -6,6 +6,7 @@ The list of data registration:
 - [[Ailments and cures]]
 - [[Events]]
 - [[Store items]]
+- [[Morale]]
 
 Other items
 - [[Newspapers]]
