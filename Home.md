@@ -7,6 +7,7 @@ The list of data registration:
 - [[Events]]
 - [[Store items]]
 - [[Morale]]
+- [[Hills and Slopes]]
 
 Other items
 - [[Newspapers]]
